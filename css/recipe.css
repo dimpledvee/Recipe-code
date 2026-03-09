@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color:#f9f4ef;
+  justify-content: center;
+  display: flex;
+  padding: 40px 0;
+
+}
+.card {
+  background-color: #ffffff;
+   border-radius: 20px;
+  max-width: 400px;
+  width: 100%;
+  padding: 20px;
+  box-shadow: 0 8px 20px;
+}
+.preparation {
+  background-color:#ffe6e6;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+display: block;
+object-fit: cover;
+height:200px;
+}
+
+  table{
+  width: 100%;
+  border-collapse:collapse;
+  }
+  td ,th{
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+  }
+  .value{
+  text-align: right;
+  font-weight: bold;
+  color: hsl(14 45% 36%);
+  }
+  .nutrition{
+    padding: 10px 0;
+    border-radius: 1px solid #e0e0e0;
+  }
+  .nutrition tr :last-child td{
+    border-bottom: none;
+  }
+
+  ul, ol{
+  list-style: none;
+ padding-left: 0;
+ margin-bottom: 20px;}
+ li{
+  margin-bottom: 8px;
+  line-height: 1.5;
+  font-weight: 300;
+    color: hsl(0, 0%,20%)
+ }
+ ul li::before {
+    content: ".";
+display: inline-block;
+   width: 1em;
+   color: hsl(14,45%,36%);
+  
+  }
+  ol li::before{
+    /* content */
+  }
+ .preparation ,
+ .ingredients{
+  margin-top: 10px;
+  margin-bottom: 20px;
+
+ } 
+p{
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+h2{
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center;
+  color:hsl(0, 0%, 20%);
+}
+h3{
+  font-size: 18px;
+ font-weight: 700;
+ margin-bottom: 8px;
+ color: hsl(0, 0%, 20%);
+ text-align: justify;
+}

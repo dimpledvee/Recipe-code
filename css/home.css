@@ -1,0 +1,22 @@
+*{
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(3 1fr);
+    grid-template-rows: repeat(3 1fr);
+    gap: 10px;
+}
+.grid-item:nth-child(odd){
+    background-color: blue;
+    color: white;
+    text-align: center;
+    border: 1px solid black;
+}
+.grid-item:nth-child(even){
+    background-color: red;
+    color: white;
+    text-align: center;
+}

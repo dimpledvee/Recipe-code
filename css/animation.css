@@ -1,0 +1,14 @@
+.globe{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(
+        90deg,
+        #1e90ff 0%,
+        green 30%,
+        red 30%
+        
+        
+     
+    )
+}

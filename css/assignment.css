@@ -1,0 +1,47 @@
+body{background-color: black ; 
+ color: white;
+font-family: Arial,sans-serif;}
+.nav-img{width:50px;
+height: 50px;
+border-radius: 10px;}
+.navbar {display:flex; 
+    justify-content: space-between;
+align-items:center;
+padding:20px 40px; }
+
+.menu{list-style: none;
+display: flex;
+gap: 20px;}
+
+.contact-btn{background-color: aqua;
+border: none;
+padding: 10px 20px;
+border-radius: 5px;
+cursor: pointer;}
+
+.body-img{width: 500px;
+height: 500px;
+border-radius: 50px;
+border: none;
+margin-right: 40px;}
+h6{ color: cyan;}
+
+.web{font-weight: 300 ;
+font-size: 50px;}
+
+.highlight{color: cyan;}
+.text{display: flex;
+flex-direction: column;
+gap: 10px;}
+
+.cv-btn{background-color:#1abc9c; 
+    color: cyan;
+    padding: 10px 20px;
+border: none;
+cursor: pointer;
+border-radius: 5px;
+align-self: flex-start;}
+
+.hero{display: flex;
+align-items: center;
+gap: 40px;}

@@ -1,0 +1,95 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+header{
+background-color: black;
+color: white;}
+
+.menu li > a{
+color: white;
+text-decoration: none;
+}
+
+.navbar{
+display: flex;
+justify-content: space-between;
+padding: 20px 40px;
+align-items: center;
+
+}
+.menu li > a:hover{
+    color: blueviolet;
+    border-bottom: 1px solid orange;
+}
+
+.menu{
+display: flex;
+gap: 40px;
+list-style: none;}
+
+.nav-btn{
+cursor: pointer;
+background-color: orange;
+color: white;
+}
+
+.nav-btn:hover{
+color:blue;
+}
+.kodex1{
+    background-image: url("../img/first_slide.png");
+    width: 100%;
+    min-height: 500px;
+    color: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.kodex2{
+    background-color: white;
+    width: 100%;
+    min-height: 500px;
+    justify-content: space-between;
+    
+}
+.kodex3{
+    background-color: black;
+    color: white;
+}
+.kodex4{
+    background-color: black;
+}
+.kodex5{
+    background-color: white;
+
+}
+.kodex6{
+background-color: black;
+color: white;
+}
+.kodex7{
+background-color: white;
+}
+footer{
+background-color: black;
+color: white;
+}
+.approach{
+    display: flex;
+flex-direction: column;
+    gap: 24px;
+}
+.box{display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.kodex8{
+    background-color: black;
+    flex-direction: columnb;
+}
